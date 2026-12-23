@@ -64,9 +64,9 @@ const documentDir = locale.dir;
     <slot />
 
     <script>
-      if (import.meta.env.DEV && import.meta.env.PUBLIC_EDITOR_ENABLED === "true" && window.parent !== window) {
-        import("@/core/editor/bridge").then(({ initEditorBridge }) => initEditorBridge());
-      }
+      import { initClient } from "@/core/runtime/client";
+
+      initClient();
     </script>
   </body>
 </html>
