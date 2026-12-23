@@ -1,0 +1,20 @@
+{
+  "indexNow": {
+    "enabled": false,
+    "generateKeyFile": true,
+    "manifest": {
+      "enabled": true,
+      "outputPath": ".astro-seo/content-manifest.json",
+      "records": []
+    }
+  },
+  "audit": {
+    "enabled": true,
+    "report": {
+      "format": "json",
+      "outputPath": ".astro-seo/audit-report.json"
+    },
+    "console": true,
+    "rules": {}
+  }
+}

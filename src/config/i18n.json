@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "defaultLocale": "en",
+  "locales": [
+    {"code": "en", "label": "English", "dir": "ltr"}
+  ],
+  "routing": {
+    "prefixDefaultLocale": false,
+    "redirectToDefaultLocale": true,
+    "fallbackType": "redirect"
+  },
+  "fallback": {}
+}

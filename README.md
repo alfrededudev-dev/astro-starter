@@ -1,46 +1,81 @@
-# Astro Starter Kit: Basics
+# Astro Starter
+
+Infrastructure-only Astro starter for CMS-managed websites.
+
+## Stack
+
+- Astro
+- React
+- TypeScript
+- StyleX
+- Zustand
+- React Hook Form
+- Yup
+- Astro SEO
+- Astro ClientRouter
+
+## Project Structure
+
+| Directory | Purpose |
+|---|---|
+| `src/core` | Starter-managed infrastructure |
+| `src/config` | Project configuration |
+| `src/components` | Project components |
+| `src/layouts` | Project layouts |
+| `src/pages` | Project routes |
+| `src/assets` | Project assets |
+| `src/stores` | Project state |
+| `src/styles` | Global styles and theme tokens |
+| `src/lib` | Project-specific utilities |
+| `public` | Public static files |
+
+## Commands
 
 ```sh
-npm create astro@latest -- --template basics
+pnpm install
+pnpm dev
+pnpm check
+pnpm build
+pnpm preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Environment
 
-## 🚀 Project Structure
+Copy `.env.example` to `.env` and configure the required environment variables.
 
-Inside of your Astro project, you'll see the following folders and files:
+## Rendering Modes
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+Rendering mode is configured in `src/config/project.json`.
+
+- `static` — static site generation.
+- `hybrid` — static generation with on-demand routes.
+- `server` — server-side rendering.
+
+## Starter Development
+
+The starter repository must not contain project-specific components, layouts, pages or assets.
+
+Local playground files can be excluded using `.git/info/exclude`:
+
+```gitignore
+/src/components/*
+!/src/components/.gitkeep
+/src/pages/*
+!/src/pages/.gitkeep
+/src/layouts/*
+!/src/layouts/.gitkeep
+/src/assets/*
+!/src/assets/.gitkeep
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+These exclusions are local to the starter repository and must not be added to the shared `.gitignore`.
 
-## 🧞 Commands
+## Starter Updates
 
-All commands are run from the root of the project, from a terminal:
+The `src/core` directory contains infrastructure maintained by the starter.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Project-specific files outside `src/core` may be modified by the CMS or developers.
 
-## 👀 Want to learn more?
+Derived projects use separate Git remotes for the starter and the project repository.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Starter updates must preserve project-specific changes and resolve merge conflicts before deployment.

@@ -1,0 +1,82 @@
+:root {
+  /* Colors */
+  --color-primary: #2563eb;
+  --color-secondary: #64748b;
+  --color-accent: #8b5cf6;
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+  --color-inverse: #ffffff;
+  --color-muted: #737373;
+  --color-surface: #f5f5f5;
+  --color-border: #e5e5e5;
+
+  /* Feedback */
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+  --color-warning: #d97706;
+  --color-info: #0284c7;
+
+  /* Font families */
+  --font-primary: Arial, sans-serif;
+  --font-secondary: Arial, sans-serif;
+  --font-mono: monospace;
+
+  /* Font sizes */
+  --font-size-xs: 12rem;
+  --font-size-sm: 14rem;
+  --font-size-md: 16rem;
+  --font-size-lg: 20rem;
+  --font-size-xl: 24rem;
+  --font-size-2xl: 32rem;
+  --font-size-3xl: 40rem;
+  --font-size-4xl: 48rem;
+
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Letter spacing */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.02em;
+
+  /* Spacing */
+  --spacing-xs: 4rem;
+  --spacing-sm: 8rem;
+  --spacing-md: 16rem;
+  --spacing-lg: 24rem;
+  --spacing-xl: 32rem;
+  --spacing-2xl: 48rem;
+  --spacing-3xl: 64rem;
+  --spacing-4xl: 96rem;
+
+  /* Border widths */
+  --border-width-sm: 1rem;
+  --border-width-md: 2rem;
+  --border-width-lg: 4rem;
+
+  /* Border radius */
+  --radius-none: 0;
+  --radius-xs: 2rem;
+  --radius-sm: 4rem;
+  --radius-md: 8rem;
+  --radius-lg: 12rem;
+  --radius-xl: 16rem;
+  --radius-2xl: 24rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-sm: 0 1rem 2rem rgb(0 0 0 / 5%);
+  --shadow-md: 0 4rem 8rem rgb(0 0 0 / 10%);
+  --shadow-lg: 0 8rem 24rem rgb(0 0 0 / 12%);
+  --shadow-xl: 0 16rem 48rem rgb(0 0 0 / 16%);
+}

@@ -1,6 +1,9 @@
 # build output
 dist/
 
+# Generated SEO reports and manifests
+.astro-seo/
+
 # generated types
 .astro/
 
@@ -13,12 +16,14 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# environment variables
+# Environment variables
 .env
-.env.production
+.env.*
+!.env.example
 
 # macOS-specific files
 .DS_Store
 
-# jetbrains setting folder
+# IDE
 .idea/
+.vscode/
