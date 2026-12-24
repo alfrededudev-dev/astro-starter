@@ -1,0 +1,141 @@
+{
+  "schemaVersion":  1,
+  "id":  null,
+  "name":  "Astro Starter",
+  "description":  "",
+  "url":  "https://example.com",
+  "renderingMode":  "static",
+  "preview": {
+    "enabled": false
+  },
+  "editor": {
+    "enabled": false,
+    "origin": ""
+  },
+  "i18n":  {
+   "enabled":  false,
+   "defaultLocale":  "en",
+   "locales":  [
+     {"code":  "en", "label":  "English", "dir":  "ltr"}
+   ],
+   "routing":  {
+     "prefixDefaultLocale":  false,
+     "redirectToDefaultLocale":  true,
+     "fallbackType":  "redirect"
+   },
+   "fallback":  {}
+  },
+  "seo":  {
+    "site":  {
+      "name": "Example website"
+    },
+    "defaults":  {
+      "titleTemplate":  "{page.title} | {site.name}",
+      "robots":  {
+        "index":  true,
+        "follow":  true,
+        "nosnippet":  false,
+        "noimageindex":  false,
+        "notranslate":  false,
+        "maxSnippet":  -1,
+        "maxImagePreview":  "large",
+        "maxVideoPreview":  -1,
+        "unavailableAfter":  null,
+        "bots":  {},
+        "noarchive":  false,
+        "additionalDirectives":  []
+      },
+      "canonical":  {"mode":  "auto","url":  null},
+      "openGraph":  {"enabled":  true, "type":  "website"},
+      "twitter":  {"enabled":  true, "card":  "summary_large_image"},
+      "structuredData":  {
+        "enabled":  true,
+        "auto":  {
+          "organization":  true,
+          "website":  true,
+          "webpage":  true
+        },
+        "items":  []
+      },
+      "sitemap":  {
+        "exclude":  false,
+        "lastmod":  null
+      },
+      "ai":  {
+        "exclude":  false
+      }
+    },
+    "pageDefaults":  {},
+    "homepage":  {},
+    "pages":  {},
+    "collections":  {},
+    "canonical":  {
+      "trailingSlash":  "ignore",
+      "allowedQueryParams":  ["page"]
+    },
+    "sitemap":  {
+      "enabled":  true,
+      "exclude":  [],
+      "excludePrefixes":  [],
+      "customPages":  [],
+      "lastmodByPath":  {}
+    },
+    "robotsTxt":  {
+      "enabled":  true,
+      "sitemap":  true,
+      "additionalSitemaps":  [],
+      "disallowPreview":  true,
+      "groups":  [
+        {
+          "userAgent":  "*",
+          "allow":  ["/"],
+          "disallow":  []
+        }
+      ]
+    },
+    "ai":  {
+      "enabled":  false,
+      "crawlers":  {
+        "search":  "inherit",
+        "training":  "inherit",
+        "userRetrieval":  "inherit",
+        "overrides":  {}
+      },
+      "content":  {
+        "enabled":  false,
+        "markdown":  {
+          "enabled":  false,
+          "outputPrefix":  "/_ai"
+        },
+        "llms":  {
+          "enabled":  false,
+          "full":  false
+        },
+        "extraction":  {
+          "includeSelectors":  [],
+          "excludeSelectors":  []
+        }
+      }
+    }
+  },
+  "seoIntegration":  {
+    "indexNow":  {
+      "enabled":  false,
+      "generateKeyFile":  true,
+      "manifest":  {
+        "enabled":  true,
+        "outputPath":  ".astro-seo/content-manifest.json",
+        "records":  []
+      }
+    },
+    "audit":  {
+      "enabled":  true,
+      "report":  {
+        "format":  "json",
+        "outputPath":  ".astro-seo/audit-report.json"
+      },
+      "console":  true,
+      "rules":  {}
+    }
+  }
+}

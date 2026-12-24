@@ -1,9 +1,14 @@
+import { siteConfig } from "@/config/site";
+
 let initialized = false;
 
 export function initEditorBridge() {
+  if (!import.meta.env.DEV) return;
+  if (!siteConfig.editor.enabled) return;
   if (initialized || window.parent === window) return;
 
-  const editorOrigin = import.meta.env.PUBLIC_EDITOR_ORIGIN;
+  const editorOrigin = siteConfig.editor.origin;
+
   if (!editorOrigin) return;
 
   if (!URL.canParse(editorOrigin)) return;
