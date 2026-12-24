@@ -57,7 +57,13 @@ export function createProjectConfig() {
             react(),
             seo(seoConfig, {...siteConfig.seoIntegration, environment})
         ],
+        server: {
+            port: siteConfig.devServer.port,
+        },
         vite: {
+            server: {
+                strictPort: true,
+            },
             plugins: [
                 stylex.vite({useCSSLayers: true, runtimeInjection: false})
             ]

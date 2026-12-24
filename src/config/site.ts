@@ -13,6 +13,9 @@ export interface SiteConfig {
     description: string;
     url: string;
     renderingMode: RenderingMode;
+    devServer: {
+        port: number;
+    };
     i18n: I18nConfig;
     seo: Omit<SeoConfig, "site"> & { site: NonNullable<SeoConfig["site"]>; };
     seoIntegration: AstroSeoIntegrationOptions;

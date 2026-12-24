@@ -5,6 +5,9 @@
   "description":  "",
   "url":  "https://example.com",
   "renderingMode":  "static",
+  "devServer": {
+    "port": 4321
+  },
   "preview": {
     "enabled": false
   },
