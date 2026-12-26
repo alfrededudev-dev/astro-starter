@@ -65,7 +65,7 @@ export function createProjectConfig() {
                 strictPort: true,
             },
             plugins: [
-                stylex.vite({useCSSLayers: true, runtimeInjection: false})
+                stylex.vite({useCSSLayers: true, runtimeInjection: false, aliases:{"@/*": ["./src/*"]}})
             ]
         }
     });
