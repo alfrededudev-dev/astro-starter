@@ -6,6 +6,11 @@ import seo from "@martindev1902/astro-seo/integration";
 import type { SeoConfig } from "@martindev1902/astro-seo";
 import { createI18nConfig } from "@/core/i18n/config";
 import { siteConfig } from "@/config/site";
+import { fileURLToPath } from "node:url";
+
+const srcDir = fileURLToPath(
+    new URL("./src/", import.meta.url)
+);
 
 export function createProjectConfig() {
     const {renderingMode, url: site, i18n: i18nConfig} = siteConfig;
@@ -65,7 +70,7 @@ export function createProjectConfig() {
                 strictPort: true,
             },
             plugins: [
-                stylex.vite({useCSSLayers: true, runtimeInjection: false, aliases:{"@/*": ["./src/*"]}})
+                stylex.vite({useCSSLayers: true, runtimeInjection: false, aliases:{"@/*": [`${srcDir}`]}})
             ]
         }
     });
