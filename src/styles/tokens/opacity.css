@@ -1,0 +1,9 @@
+:root {
+    /* Opacity */
+    --opacity-none: 0;
+    --opacity-subtle: 0.15;
+    --opacity-muted: 0.6;
+    --opacity-disabled: 0.5;
+    --opacity-overlay: 0.75;
+    --opacity-full: 1;
+}

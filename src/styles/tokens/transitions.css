@@ -1,0 +1,13 @@
+:root {
+    /* Duration */
+    --duration-none: 0ms;
+    --duration-fast: 150ms;
+    --duration-normal: 300ms;
+    --duration-slow: 500ms;
+
+    /* Easing */
+    --easing-linear: linear;
+    --easing-in: ease-in;
+    --easing-out: ease-out;
+    --easing-in-out: ease-in-out;
+}

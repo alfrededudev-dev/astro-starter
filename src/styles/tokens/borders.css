@@ -1,0 +1,17 @@
+:root {
+    /* Border width */
+    --border-width-none: 0;
+    --border-width-sm: 1rem;
+    --border-width-md: 2rem;
+    --border-width-lg: 4rem;
+
+    /* Border radius */
+    --radius-none: 0;
+    --radius-xs: 2rem;
+    --radius-sm: 4rem;
+    --radius-md: 8rem;
+    --radius-lg: 16rem;
+    --radius-xl: 24rem;
+    --radius-2xl: 32rem;
+    --radius-full: calc(infinity * 1rem);
+}

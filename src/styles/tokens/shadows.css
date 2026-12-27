@@ -1,0 +1,8 @@
+:root {
+    --shadow-none: none;
+    --shadow-sm: 0 1rem 3rem rgb(0 0 0 / 8%);
+    --shadow-md: 0 4rem 8rem rgb(0 0 0 / 10%);
+    --shadow-lg: 0 8rem 24rem rgb(0 0 0 / 12%);
+    --shadow-xl: 0 16rem 48rem rgb(0 0 0 / 16%);
+    --shadow-inner: inset 0 2rem 6rem rgb(0 0 0 / 10%);
+}

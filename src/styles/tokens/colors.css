@@ -1,0 +1,28 @@
+:root {
+    /* Brand */
+    --color-primary: #2563eb;
+    --color-secondary: #475569;
+    --color-accent: #ea580c;
+
+    /* Background */
+    --color-background: #ffffff;
+    --color-surface: #f5f5f5;
+    --color-background-inverse: #171717;
+
+    /* Text */
+    --color-foreground: #171717;
+    --color-muted: #737373;
+    --color-inverse: #ffffff;
+    --color-on-primary: #ffffff;
+    --color-on-secondary: #ffffff;
+    --color-on-accent: #000000;
+
+    /* Border */
+    --color-border: #e5e5e5;
+
+    /* Feedback */
+    --color-success: #16a34a;
+    --color-warning: #d97706;
+    --color-error: #dc2626;
+    --color-info: #0284c7;
+}
