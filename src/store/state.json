@@ -1,0 +1,32 @@
+{
+  "mobileMenuOpen": {
+    "type": "boolean",
+    "default": false,
+    "persistence": "none"
+  },
+  "contactModalOpen": {
+    "type": "boolean",
+    "default": false,
+    "persistence": "none"
+  },
+  "counter": {
+    "type": "number",
+    "default": 0,
+    "persistence": "local"
+  },
+  "searchQuery": {
+    "type": "string",
+    "default": "",
+    "persistence": "session"
+  },
+  "savedQuery": {
+    "type": "string",
+    "default": "",
+    "persistence": "local"
+  },
+  "selectedItems": {
+    "type": "array",
+    "default": [],
+    "persistence": "local"
+  }
+}

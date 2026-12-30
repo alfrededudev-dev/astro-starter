@@ -4,6 +4,15 @@ import { breakpoints } from "@/core/styles/breakpoints.stylex";
 const MOBILE = breakpoints.MOBILE;
 
 export const typography = stylex.create({
+    body: {
+        fontFamily: "var(--font-default)",
+        fontWeight: 400,
+        fontSize: {
+            default: "16rem",
+            [MOBILE]: "14rem",
+        },
+        lineHeight: 1.5,
+    },
     h1: {
         fontFamily: "var(--font-default)",
         fontWeight: 700,

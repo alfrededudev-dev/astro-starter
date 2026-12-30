@@ -10,7 +10,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@astrojs/node": "^11.2.1",
@@ -31,7 +33,9 @@
     "@stylexjs/unplugin": "^0.19.2",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
     "typescript": "^6.0.3",
-    "vite": "8.4.4"
+    "vite": "8.4.4",
+    "vitest": "^5.1.2"
   }
 }
