@@ -1,5 +1,5 @@
 :root {
     --font-inter: "Inter", sans-serif;
 
-    --font-default: var(--font-inter);
+    --font-default: var(--font-inter); /* lock */
 }

@@ -1,9 +1,9 @@
 :root {
     /* Opacity */
-    --opacity-none: 0;
-    --opacity-subtle: 0.15;
-    --opacity-muted: 0.6;
-    --opacity-disabled: 0.5;
-    --opacity-overlay: 0.75;
-    --opacity-full: 1;
+    --opacity-none: 0; /* lock */
+    --opacity-subtle: 0.15; /* lock */
+    --opacity-muted: 0.6; /* lock */
+    --opacity-disabled: 0.5; /* lock */
+    --opacity-overlay: 0.75; /* lock */
+    --opacity-full: 1; /* lock */
 }

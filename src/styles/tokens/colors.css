@@ -1,28 +1,28 @@
 :root {
     /* Brand */
-    --color-primary: #2563eb;
-    --color-secondary: #475569;
-    --color-accent: #ea580c;
+    --color-primary: #2563eb; /* lock */
+    --color-secondary: #475569; /* lock */
+    --color-accent: #ea580c; /* lock */
 
     /* Background */
-    --color-background: #ffffff;
-    --color-surface: #f5f5f5;
-    --color-background-inverse: #171717;
+    --color-background: #ffffff; /* lock */
+    --color-surface: #f5f5f5; /* lock */
+    --color-background-inverse: #171717; /* lock */
 
     /* Text */
-    --color-foreground: #171717;
-    --color-muted: #737373;
-    --color-inverse: #ffffff;
-    --color-on-primary: #ffffff;
-    --color-on-secondary: #ffffff;
-    --color-on-accent: #000000;
+    --color-foreground: #171717; /* lock */
+    --color-muted: #737373; /* lock */
+    --color-inverse: #ffffff; /* lock */
+    --color-on-primary: #ffffff; /* lock */
+    --color-on-secondary: #ffffff; /* lock */
+    --color-on-accent: #000000; /* lock */
 
     /* Border */
-    --color-border: #e5e5e5;
+    --color-border: #e5e5e5; /* lock */
 
     /* Feedback */
-    --color-success: #16a34a;
-    --color-warning: #d97706;
-    --color-error: #dc2626;
-    --color-info: #0284c7;
+    --color-success: #16a34a; /* lock */
+    --color-warning: #d97706; /* lock */
+    --color-error: #dc2626; /* lock */
+    --color-info: #0284c7; /* lock */
 }

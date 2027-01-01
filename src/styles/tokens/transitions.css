@@ -1,13 +1,13 @@
 :root {
     /* Duration */
-    --duration-none: 0ms;
-    --duration-fast: 150ms;
-    --duration-normal: 300ms;
-    --duration-slow: 500ms;
+    --duration-none: 0ms; /* lock */
+    --duration-fast: 150ms; /* lock */
+    --duration-normal: 300ms; /* lock */
+    --duration-slow: 500ms; /* lock */
 
     /* Easing */
-    --easing-linear: linear;
-    --easing-in: ease-in;
-    --easing-out: ease-out;
-    --easing-in-out: ease-in-out;
+    --easing-linear: linear; /* lock */
+    --easing-in: ease-in; /* lock */
+    --easing-out: ease-out; /* lock */
+    --easing-in-out: ease-in-out; /* lock */
 }

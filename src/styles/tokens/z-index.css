@@ -1,10 +1,10 @@
 :root {
-    --z-index-base: 0;
-    --z-index-sticky: 100;
-    --z-index-dropdown: 200;
-    --z-index-overlay: 300;
-    --z-index-modal: 400;
-    --z-index-popover: 500;
-    --z-index-toast: 600;
-    --z-index-tooltip: 700;
+    --z-index-base: 0; /* lock */
+    --z-index-sticky: 100; /* lock */
+    --z-index-dropdown: 200; /* lock */
+    --z-index-overlay: 300; /* lock */
+    --z-index-modal: 400; /* lock */
+    --z-index-popover: 500; /* lock */
+    --z-index-toast: 600; /* lock */
+    --z-index-tooltip: 700; /* lock */
 }
