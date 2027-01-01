@@ -4,7 +4,7 @@ import { breakpoints } from "@/core/styles/breakpoints.stylex";
 const MOBILE = breakpoints.MOBILE;
 
 export const containers = stylex.create({
-    default: {
+    default: { // lock
         width: "100%",
         boxSizing: "border-box",
         maxWidth: {
@@ -18,7 +18,7 @@ export const containers = stylex.create({
         marginInline: "auto",
     },
 
-    narrow: {
+    narrow: { // lock
         width: "100%",
         boxSizing: "border-box",
         maxWidth: {
@@ -31,8 +31,7 @@ export const containers = stylex.create({
         },
         marginInline: "auto",
     },
-
-    wide: {
+    wide: { // lock
         width: "100%",
         boxSizing: "border-box",
         maxWidth: {
@@ -45,7 +44,7 @@ export const containers = stylex.create({
         },
         marginInline: "auto",
     },
-    fluid: {
+    fluid: { // lock
         width: "100%",
         boxSizing: "border-box",
         maxWidth: {
@@ -58,7 +57,7 @@ export const containers = stylex.create({
         },
         marginInline: "auto",
     },
-    full: {
+    full: { // lock
         width: "100%",
         boxSizing: "border-box",
 
