@@ -4,10 +4,4 @@
     --duration-fast: 150ms; /* lock */
     --duration-normal: 300ms; /* lock */
     --duration-slow: 500ms; /* lock */
-
-    /* Easing */
-    --easing-linear: linear; /* lock */
-    --easing-in: ease-in; /* lock */
-    --easing-out: ease-out; /* lock */
-    --easing-in-out: ease-in-out; /* lock */
 }
