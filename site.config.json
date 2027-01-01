@@ -140,5 +140,8 @@
       "console":  true,
       "rules":  {}
     }
+  },
+  "icons": {
+    "groups": []
   }
 }

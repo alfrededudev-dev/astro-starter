@@ -7,6 +7,9 @@ import { getLocale } from "@/core/i18n/locale";
 import { ClientRouter } from "astro:transitions";
 import * as stylex from "@stylexjs/stylex";
 import {typography} from "@/styles/presets"
+import fontsCssHref from "@/styles/libs/fonts.min.css?url&no-inline";
+import iconsCssHref from "@/styles/libs/icons.min.css?url&no-inline";
+
 interface Props {
   lang?: string;
   seo?: SeoOptions;
@@ -47,6 +50,8 @@ const documentDir = locale.dir;
       html {font-size: calc(100vw / 360);}
       @media (min-width: 992px) {html {font-size: calc(100vw / 1440);}}
     </style>
+    <link rel="stylesheet" href={fontsCssHref} />
+    <link rel="stylesheet" href={iconsCssHref} />
 
     {
       import.meta.env.DEV && (
